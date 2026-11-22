@@ -34,6 +34,7 @@
     unstable.vesktop
     unstable.supersonic
     unstable.vlc
+    unstable.proton-vpn
     # unstable.<pkg>
   ];
 }
