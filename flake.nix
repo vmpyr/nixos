@@ -40,6 +40,12 @@
 
     # Hermes Desktop: client for the remote Hermes agent (not following nixpkgs; upstream targets unstable)
     hermes-agent.url = "github:NousResearch/hermes-agent";
+
+    # SpotX: Spotify patched at build time
+    spotx-nix = {
+      url = "github:SpotX-Official/SpotX-Nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -68,6 +74,7 @@
           {
             nixpkgs.overlays = [
               helium.overlays.default # pkgs.helium
+              inputs.spotx-nix.overlays.default # pkgs.spotify-spotx
               (final: prev: {
                 unstable = import nixpkgs-unstable {
                   system = prev.stdenv.hostPlatform.system;
