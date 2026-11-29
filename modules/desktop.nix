@@ -27,8 +27,8 @@
   programs.kdeconnect.enable = true; # phone integration; opens TCP/UDP 1714-1764
   programs.localsend.enable = true; # AirDrop-style file transfer; opens port 53317
 
-  # --- Hermes Desktop: client for the remote Hermes agent ---
   environment.systemPackages = [
     inputs.hermes-agent.packages.${pkgs.stdenv.hostPlatform.system}.desktop
+    (pkgs.callPackage ../pkgs/ytm-rs.nix { })
   ];
 }
