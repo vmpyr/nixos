@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
 {
   # --- Storage (btrfs on LUKS) ---
@@ -41,4 +41,11 @@
     enable = true;
     enable32Bit = true;
   };
+
+  # --- Ethernet: RTL8125B (Realtek r8125 driver instead of in-kernel r8169) ---
+  boot.extraModulePackages = [ config.boot.kernelPackages.r8125 ];
+  boot.blacklistedKernelModules = [ "r8169" ];
+  boot.extraModprobeConfig = ''
+    options r8125 aspm=0 eee_enable=0 eee_giga_lite=0
+  '';
 }
