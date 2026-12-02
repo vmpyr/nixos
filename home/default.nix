@@ -35,6 +35,7 @@
     unstable.supersonic
     unstable.vlc
     unstable.proton-vpn
+    unstable.gopeed
     # unstable.<pkg>
   ];
 }
