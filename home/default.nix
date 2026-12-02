@@ -28,6 +28,7 @@
     qbittorrent
     helium
     jellyfin-desktop
+    unrar
 
     unstable.claude-code
     unstable.uv
