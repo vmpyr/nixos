@@ -13,7 +13,10 @@ in
     dedicatedServer.openFirewall = true;
     localNetworkGameTransfers.openFirewall = true;
     extraCompatPackages = [ pkgs.proton-ge-bin ];
-    extraPackages = [ pkgs.mangohud ];
+    extraPackages = [
+      pkgs.mangohud
+      pkgs.gamescope
+    ];
   };
   programs.gamemode.enable = true;
 
