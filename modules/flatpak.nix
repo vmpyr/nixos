@@ -10,7 +10,9 @@
     ];
 
     # Declaratively managed apps (Flathub IDs), e.g. "com.gopeed.Gopeed"
-    packages = [ ];
+    packages = [
+      "com.abdownloadmanager.abdownloadmanager"
+    ];
 
     # Apps installed by hand (Discover / `flatpak install`) are left alone
     uninstallUnmanaged = false;
