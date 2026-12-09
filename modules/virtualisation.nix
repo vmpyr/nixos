@@ -19,4 +19,9 @@
     autoconnect = [ "qemu:///system" ];
     uris = [ "qemu:///system" ];
   };
+
+  virtualisation.docker.rootless = {
+    enable = true;
+    setSocketVariable = true;
+  };
 }

@@ -14,4 +14,9 @@
 
   # Silence zoxide's "possible configuration issue" doctor warning
   home.sessionVariables._ZO_DOCTOR = "0";
+
+  programs.direnv = {
+    enable = true;
+    nix-direnv.enable = true;
+  };
 }
