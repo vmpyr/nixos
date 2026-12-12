@@ -23,6 +23,7 @@ in
   environment.systemPackages = [
     pkgs.unstable.r2modman # Thunderstore mod manager
     pkgs.unstable.eden # Switch emulator
+    pkgs.unstable.cemu # Wii U emulator
     pkgs.mangohud
     deadband
     (pkgs.unstable.heroic.override {
