@@ -7,6 +7,7 @@
 
     profiles.default.extensions = [
       pkgs.vscode-extensions.jnoortheen.nix-ide
+      pkgs.vscode-extensions.ms-python.python
     ];
   };
 }
