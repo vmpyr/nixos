@@ -38,9 +38,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Hermes Desktop: client for the remote Hermes agent (not following nixpkgs; upstream targets unstable)
-    hermes-agent.url = "github:NousResearch/hermes-agent";
-
     # SpotX: Spotify patched at build time
     spotx-nix = {
       url = "github:SpotX-Official/SpotX-Nix";

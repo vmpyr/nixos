@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }:
+{ ... }:
 
 {
   # --- Desktop: KDE Plasma 6 on Wayland ---
@@ -26,8 +26,4 @@
   # --- Device sharing ---
   programs.kdeconnect.enable = true; # phone integration; opens TCP/UDP 1714-1764
   programs.localsend.enable = true; # AirDrop-style file transfer; opens port 53317
-
-  environment.systemPackages = [
-    inputs.hermes-agent.packages.${pkgs.stdenv.hostPlatform.system}.desktop
-  ];
 }
