@@ -29,6 +29,8 @@
     helium
     jellyfin-desktop
     unrar
+    spotify-spotx
+    kdePackages.akregator
 
     unstable.claude-code
     unstable.uv
