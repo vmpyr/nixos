@@ -7,6 +7,7 @@
     ./alacritty.nix
     ./tmux.nix
     ./neovim.nix
+    ./opencode.nix
     ./vscodium.nix
     ./plasma.nix
     ./git.nix
