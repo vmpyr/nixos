@@ -23,6 +23,16 @@
           mods = "Control";
           action = "Paste";
         }
+        {
+          key = "Enter";
+          mods = "Shift";
+          chars = builtins.fromJSON ''"\u001b[13;2u"'';
+        }
+        {
+          key = "Enter";
+          mods = "Control";
+          chars = builtins.fromJSON ''"\u001b[13;5u"'';
+        }
       ];
 
       # Always land in tmux: attach to the `main` session, or create it.

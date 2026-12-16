@@ -40,6 +40,8 @@
     ];
 
     extraConfig = ''
+      set -s extended-keys on
+
       # Truecolor + hyperlinks from alacritty
       set -ga terminal-features ",alacritty:RGB"
       set -ga terminal-features "*:hyperlinks"
