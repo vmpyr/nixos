@@ -26,6 +26,7 @@
     btop
     tig
     python3
+    pipx
     qbittorrent
     helium
     jellyfin-desktop
