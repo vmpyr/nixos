@@ -34,7 +34,6 @@
     spotify-spotx
     kdePackages.akregator
 
-    unstable.claude-code
     unstable.uv
     unstable.vesktop
     unstable.supersonic
